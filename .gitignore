@@ -1,3 +1,6 @@
 .env
 node_modules
 # Force update to trigger Git
+scripts
+dist
+build
