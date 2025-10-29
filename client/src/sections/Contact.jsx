@@ -139,7 +139,7 @@ export default function Contact() {
                 {[
                   {
                     icon: <FaFacebook size={30} />,
-                    link: 'https://facebook.com/shukri.redi',
+                    link: 'https://www.facebook.com/ShuSha55',
                     color: '#3157a9ff',
                   },
                   {

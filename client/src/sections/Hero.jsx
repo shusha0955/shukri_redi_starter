@@ -71,12 +71,12 @@ export default function Hero() {
 
         {/* Buttons */}
         <FadeInSection delay={0.4}>
-          <div className="d-flex flex-wrap justify-content-center gap-3 mt-3">
+          <div className="d-flex flex-wrap justify-content-center gap-3 mt-3 ">
             <Button
               href="#projects"
               variant="primary"
               size="lg"
-              className="px-4 py-2 rounded-pill fw-semibold shadow-sm responsive-btn"
+              className="px-4 py-2 rounded-pill fw-semibold shadow-sm responsive-btn glow-btn"
             >
               View Projects
             </Button>
@@ -84,7 +84,7 @@ export default function Hero() {
               href="#Contact"
               variant="outline-primary"
               size="lg"
-              className="px-4 py-2 rounded-pill fw-semibold shadow-sm responsive-btn"
+              className="px-4 py-2 rounded-pill fw-semibold shadow-sm responsive-btn glow-btn"
             >
               Hire Me
             </Button>
@@ -95,7 +95,7 @@ export default function Hero() {
         <FadeInSection delay={0.5}>
           <div className="d-flex justify-content-center gap-4 mt-4">
             <a
-              href="https://github.com/shukriRedi"
+              href="https://github.com/shusha0955"
               target="_blank"
               rel="noreferrer"
               className="text-reset"
@@ -103,7 +103,7 @@ export default function Hero() {
               <FaGithub size={28} />
             </a>
             <a
-              href="https://linkedin.com/in/shukriRedi"
+              href="https://linkedin.com/in/shukri-redi"
               target="_blank"
               rel="noreferrer"
               className="text-reset"

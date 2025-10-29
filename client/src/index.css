@@ -64,3 +64,38 @@ img.rounded-circle:hover {
   object-fit: cover;
   border-radius: 50%;
 }
+.service-card {
+  border-radius: 14px;
+  padding: 18px 12px;
+  background: linear-gradient(145deg, #ffffff22, #ffffff11); /* soft translucent gradient */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.4s ease, box-shadow 0.3s, background 0.3s;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 0 25px #0d6efd55, 0 0 40px #0d6efd33; /* glowing effect */
+  background: linear-gradient(145deg, #ffffff33, #ffffff22);
+}
+
+[data-bs-theme="dark"] .service-card {
+  background: linear-gradient(145deg, #22222255, #11111133);
+  box-shadow: 0 4px 12px rgba(255,255,255,0.05);
+}
+
+[data-bs-theme="dark"] .service-card:hover {
+  box-shadow: 0 0 25px #0dcaf055, 0 0 40px #0dcaf033;
+  background: linear-gradient(145deg, #22222277, #11111144);
+}
+
+/* optional: smooth pulsing glow animation */
+@keyframes softPulse {
+  0% { box-shadow: 0 0 8px rgba(0,0,0,0.1); }
+  50% { box-shadow: 0 0 25px #0d6efd55, 0 0 40px #0d6efd33; }
+  100% { box-shadow: 0 0 8px rgba(0,0,0,0.1); }
+}
+
+.service-card.glow {
+  animation: softPulse 2.5s ease-in-out infinite;
+}
