@@ -1,5 +1,13 @@
 .env
 node_modules
+<<<<<<< HEAD
 scripts
 dist
 build
+=======
+# Force update to trigger Git
+scripts
+dist
+build
+>>>>>>> 70844119a5ddf710f50c4c3a34ae4eb2da8ae9ef
+.vscode/
